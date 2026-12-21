@@ -73,3 +73,13 @@ multiscale_strata:
   L4_CellularBiological: "cambium_xylem_phloem_and_mycorrhizal_hartig_net"
   L5_EcologicalGeomorphic: "lignotuber_resprouter_pollinator_refuge"
   L6_QuantumPhysics: "prospect_psii_exciton_coherence_par_nir_canopy_transfer"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:5b30e0c7142adcab996e485a56fd0a4232346f1966ebb28efa1e62a6ecb6620c"
+  pre_upgrade_sha256: "5b30e0c7142adcab996e485a56fd0a4232346f1966ebb28efa1e62a6ecb6620c"
